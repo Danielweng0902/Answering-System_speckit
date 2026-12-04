@@ -1,0 +1,38 @@
+{
+ "sessions": 13,
+ "first_activity_utc": "2026-11-10T06:10:08Z",
+ "last_activity_utc": "2026-11-27T13:47:11Z",
+ "active_min": 451.78,
+ "api_min": 250.82,
+ "tool_min": 152.93,
+ "non_ai_min": 48.03,
+ "tokens": {
+  "input": 2016737,
+  "output": 990585,
+  "cache_read": 236568840,
+  "cache_creation": 5296630
+ },
+ "total_tokens": 244872792,
+ "cost_usd": {
+  "input": 22.77,
+  "output": 25.97,
+  "cache_read": 86.74,
+  "cache_creation": 36.21
+ },
+ "total_cost_usd": 171.69,
+ "cost_per_active_hour_usd": 22.8,
+ "normalized_cost_usd_sonnet55": {
+  "input": 4.03,
+  "output": 9.91,
+  "cache_read": 23.66,
+  "cache_creation": 13.24
+ },
+ "normalized_total_cost_usd_sonnet55": 50.84,
+ "normalized_cost_per_active_hour_usd_sonnet55": 6.75,
+ "cost_estimate_status": [
+  "complete",
+  "partial"
+ ],
+ "unpriced_models": [],
+ "scope_note": "系統實作（規格→實作→驗證）；不含 demo 影片製作 session"
+}

@@ -19,6 +19,8 @@ tools/
 # 5 個指向本機絕對路徑的 node_modules symlink）。不加斜線兩種都擋。
 node_modules
 data/
+# docs/bonus/data/ 是加分作業的統計輸出（小型文字檔），不是 runtime DB
+!docs/bonus/data/
 dist/
 coverage/
 playwright-report/

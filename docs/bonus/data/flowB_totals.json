@@ -1,0 +1,33 @@
+{
+ "sessions": 27,
+ "sessions_by_agent": {"codex": 16, "claude": 11},
+ "date_range_by_agent": {"codex": "2026-11-14 ~ 2026-11-24", "claude": "2026-11-14 ~ 2026-11-28"},
+ "first_activity_utc": "2026-11-14T00:00:00Z",
+ "last_activity_utc": "2026-11-28T23:59:59Z",
+ "active_min": 1116.25,
+ "api_min": 315.36,
+ "tool_min": 385.61,
+ "non_ai_min": 415.28,
+ "tokens": {
+  "input": 4703508,
+  "output": 2190417,
+  "cache_read": 829224111,
+  "cache_creation": 8854961
+ },
+ "total_tokens": 844972997,
+ "cost_usd": {
+  "input": 0.42,
+  "output": 35.14,
+  "cache_read": 142.64,
+  "cache_creation": 72.29
+ },
+ "total_cost_usd": 250.49,
+ "cost_per_active_hour_usd": 13.46,
+ "cost_estimate_status": ["partial"],
+ "unpriced_models": ["codex-auto-review"],
+ "source": "OpenSpec 組 2026-12-05 信件提供之彙整表（非 session_stats.py CSV 原始輸出）；所有加總已由 SpecKit 組驗算一致",
+ "methodology_notes": [
+  "Claude Code：續接 session 會重複複製先前 cost-state 累計摘要、且 11/22 後缺少摘要 → 對方移除 cost-state 改以逐筆訊息估算（相同訊息不重複計費）；active 採所有 log 時間戳聯集（間隔 >300s 排除）；逐筆估算之 API 時間較官方摘要低估約一半、工具時間略偏高",
+  "Codex：已解壓所有 .jsonl.zst；11 筆 codex-auto-review session 工具無法定價（679,659 input／11,131 output／3,783,424 cache read tokens），費用欄為空，token 已計入總量；統一 Sonnet 5.5 單價換算時直接納入"
+ ]
+}
